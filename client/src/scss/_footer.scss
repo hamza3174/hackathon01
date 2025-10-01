@@ -1,0 +1,72 @@
+.Contant-section {
+    background-color: #191919;
+    padding: 85px;
+}
+
+.footer-logo-text {
+    margin-top: 40px;
+    font-size: 16px;
+    color: #9f9f9f;
+}
+
+.footer-logo {
+    font-size: 25px;
+}
+
+.footer-ul li:not(:last-child) {
+    margin-bottom: 15px;
+}
+
+.footer-ul li {
+    font-size: 16px;
+    list-style: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    color: #9F9F9F;
+}
+
+.footer-ul li:hover {
+    transform: scale(1.1);
+    color: white;
+}
+
+.footer-address-text {
+    color: #555555;
+    font-size: 16px;
+}
+
+.footer-number {
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+}
+
+.footer-number:hover {
+    color: #B18B5E;
+}
+
+.footer-time {
+    font-size: 16px;
+}
+
+.footer-info {
+    gap: 20px;
+}
+
+.footer-info-item {
+    margin-bottom: 10px;
+}
+
+.footer-time {
+    font-size: 15px;
+    color: #555555;
+}
+
+.footer-term {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #B18B5E;
+}

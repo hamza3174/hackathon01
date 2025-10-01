@@ -1,0 +1,19 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import '../node_modules/bootstrap/dist/js/bootstrap.js';
+/* slick-carousel default styles */
+import App from './App.jsx';
+import './Config/Global.jsx';
+import '@ant-design/v5-patch-for-react-19';
+import { BrowserRouter } from 'react-router-dom'
+import { AuthProvider } from './Context/AuthContext.jsx';
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <BrowserRouter>
+    <AuthProvider>
+    <App />
+    </AuthProvider>
+    </BrowserRouter>
+  </StrictMode>,
+)

@@ -1,0 +1,22 @@
+import { message } from "antd";
+
+window.notify = (text,type) =>{
+  switch(type){
+    case "success":
+    message.success(text)
+    break;
+
+    case "error":
+    message.error(text)
+    break;
+
+    case "info":
+    message.info(text)
+    break;
+
+    case "warning":
+    message.warning(text);
+
+    default: message.info(text);
+  }
+ }

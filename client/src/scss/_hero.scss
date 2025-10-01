@@ -1,0 +1,13 @@
+.hero-img {
+    height: 500px;
+    /* or 100vh for fullscreen */
+    object-fit: cover;
+    object-position: center;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.4);
+    /* dark overlay behind text */
+    border-radius: 10px;
+    padding: 20px;
+}
